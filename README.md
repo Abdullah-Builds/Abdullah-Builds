@@ -128,7 +128,15 @@ My GitHub is a mix of production-oriented projects, learning repositories, syste
 
 | Repository | What I Contributed | Type | Status | PR |
 |---|---|---|---|---|
+| `Abdullah-Builds/DBMedic` | Frontend | 🔧 Engineering | 🔵 Closed / Review | [View PR →](https://github.com/Abdullah-Builds/DBMedic/pull/32) |
+| `Abdullah-Builds/DBMedic` | Connecting APIs to Dashboards | 🔧 Engineering | 🔵 Closed / Review | [View PR →](https://github.com/Abdullah-Builds/DBMedic/pull/29) |
+| `Abdullah-Builds/DBMedic` | Add sandbox remediation verification and Groq diagnostics | 🔧 Engineering | 🔵 Closed / Review | [View PR →](https://github.com/Abdullah-Builds/DBMedic/pull/21) |
 | `NVIDIA-NeMo/Gym` | fix(sandbox): implement canonical task environment resolution | ✨ Feature | 🟡 Open | [View PR →](https://github.com/NVIDIA-NeMo/Gym/pull/2772) |
+| `Abdullah-Builds/DBMedic` | Feat/workload generator | 🔧 Engineering | 🔵 Closed / Review | [View PR →](https://github.com/Abdullah-Builds/DBMedic/pull/16) |
+| `Abdullah-Builds/DBMedic` | Feat/fastapi elasticsearch integration | 🔧 Engineering | 🔵 Closed / Review | [View PR →](https://github.com/Abdullah-Builds/DBMedic/pull/15) |
+| `Abdullah-Builds/DBMedic` | Feat/fault injection pgsql | 🔧 Engineering | 🔵 Closed / Review | [View PR →](https://github.com/Abdullah-Builds/DBMedic/pull/14) |
+| `Abdullah-Builds/DBMedic` | Feat/integrate elk stack with pgsql container | 🔧 Engineering | 🔵 Closed / Review | [View PR →](https://github.com/Abdullah-Builds/DBMedic/pull/13) |
+| `Abdullah-Builds/DBMedic` | feat : Loading schema in csv into Postgres Container | 🔧 Engineering | 🔵 Closed / Review | [View PR →](https://github.com/Abdullah-Builds/DBMedic/pull/12) |
 | `amh1k/montecarlo` | Feat/mpi openmp hybrid parallelism | 🔧 Engineering | 🔵 Closed / Review | [View PR →](https://github.com/amh1k/montecarlo/pull/14) |
 | `amh1k/montecarlo` | Implement MPI trial distribution | 🔧 Engineering | 🔵 Closed / Review | [View PR →](https://github.com/amh1k/montecarlo/pull/13) |
 | `agentvivekkumar/dontbemichael` | feat(quickbooks): add Changes need my OK level with one-time grants | 🔧 Engineering | 🔵 Closed / Review | [View PR →](https://github.com/agentvivekkumar/dontbemichael/pull/487) |
