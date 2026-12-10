@@ -128,6 +128,7 @@ My GitHub is a mix of production-oriented projects, learning repositories, syste
 
 | Repository | What I Contributed | Type | Status | PR |
 |---|---|---|---|---|
+| `iovisor/bcc` | Include the headers that provide these symbols directly. | 🔧 Engineering | 🟡 Open | [View PR →](https://github.com/iovisor/bcc/pull/5619) |
 | `Abdullah-Builds/DBMedic` | Frontend | 🔧 Engineering | 🔵 Closed / Review | [View PR →](https://github.com/Abdullah-Builds/DBMedic/pull/32) |
 | `Abdullah-Builds/DBMedic` | Connecting APIs to Dashboards | 🔧 Engineering | 🔵 Closed / Review | [View PR →](https://github.com/Abdullah-Builds/DBMedic/pull/29) |
 | `Abdullah-Builds/DBMedic` | Add sandbox remediation verification and Groq diagnostics | 🔧 Engineering | 🔵 Closed / Review | [View PR →](https://github.com/Abdullah-Builds/DBMedic/pull/21) |
